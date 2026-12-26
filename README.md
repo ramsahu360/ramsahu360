@@ -6,9 +6,7 @@
 
 </div>
 
-I am Ram Sahu, a DevOps engineer focused on application deployment using AWS, Linux, Git, GitHub, Docker and Kubernetes.
-I provision infrastructure with Terraform and automate CI/CD pipelines with Jenkins.
-I have deployed applications on K3s and Amazon EKS, with monitoring and security tools such as Prometheus, Grafana and Trivy.
+I am Ram Sahu, a cloud and DevOps engineer focused on application deployment using AWS, Linux, Git, GitHub, Docker and Kubernetes. I provision infrastructure with Terraform and automate CI/CD pipelines with Jenkins. I have deployed applications on K3s and Amazon EKS, with monitoring and security tools such as Prometheus, Grafana and Trivy.
 ---
 
 ## 🛠️ Tech Stack
