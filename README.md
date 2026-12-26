@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2496ED&height=200&section=header&text=Ram%20Sahu&fontSize=60&fontColor=ffffff&animation=fadeIn" width="100%" alt="Ram Sahu"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=900&color=2496ED&center=true&vCenter=true&width=700&lines=DevOps+Engineer;AWS+%7C+Docker+%7C+Kubernetes;CI%2FCD+with+Jenkins;Infrastructure+as+Code+with+Terraform" alt="DevOps Engineer"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=900&color=2496ED&center=true&vCenter=true&width=700&lines=DevOps+Engineer;AWS+%7C+Docker+%7C+Kubernetes;CI%2FCD+with+Jenkins;Infrastructure+as+Code+with+Terraform" alt="Cloud and DevOps Engineer"/>
 
 </div>
 
