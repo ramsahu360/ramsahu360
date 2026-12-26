@@ -1,21 +1,22 @@
-# 👋 Hi, I'm Ram Sahu
+<div align="center">
 
-### DevOps Engineer | AWS • CI/CD • Kubernetes • Terraform
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2496ED&height=200&section=header&text=Ram%20Sahu&fontSize=60&fontColor=ffffff&animation=fadeIn" width="100%" alt="Ram Sahu"/>
 
-I work on the **deployment side** of applications: provisioning cloud infrastructure, containerizing services, building Jenkins pipelines and setting up monitoring.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=900&color=2496ED&center=true&vCenter=true&width=700&lines=DevOps+Engineer;AWS+%7C+Docker+%7C+Kubernetes;CI%2FCD+with+Jenkins;Infrastructure+as+Code+with+Terraform" alt="DevOps Engineer"/>
+
+</div>
+
+I work on the **deployment side** of applications: cloud infrastructure, containers, Jenkins pipelines and monitoring.
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Cloud & OS**<br>
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+<img src="./tech-stack.svg" width="100%" alt="AWS, Linux, Ubuntu, Git, GitHub, Docker, Kubernetes, Terraform, Jenkins, Prometheus, Grafana, SonarQube, Datadog"/>
 
-**Containers, IaC & CI/CD**<br>
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+## 🔄 My DevOps Workflow
 
-**Monitoring & Code Quality**<br>
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white) ![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
+<img src="./pipeline.svg" width="100%" alt="Code, Build, Scan, Package, Deploy, Monitor"/>
 
 ---
 
@@ -45,3 +46,5 @@ React + Spring Boot (Java 17) + MariaDB application.
 ---
 
 ⚡ **Build • Automate • Deploy • Monitor**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2496ED,100:0f2027&height=110&section=footer" width="100%" alt=""/>
