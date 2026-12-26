@@ -2,11 +2,13 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2496ED&height=200&section=header&text=Ram%20Sahu&fontSize=60&fontColor=ffffff&animation=fadeIn" width="100%" alt="Ram Sahu"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=900&color=2496ED&center=true&vCenter=true&width=700&lines=DevOps+Engineer;AWS+%7C+Docker+%7C+Kubernetes;CI%2FCD+with+Jenkins;Infrastructure+as+Code+with+Terraform" alt="Cloud and DevOps Engineer"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=900&color=2496ED&center=true&vCenter=true&width=700&lines=DevOps+Engineer;AWS+%7C+Docker+%7C+Kubernetes;CI%2FCD+with+Jenkins;Infrastructure+as+Code+with+Terraform" alt="DevOps Engineer"/>
 
 </div>
 
-I am Ram Sahu, a cloud and DevOps engineer focused on application deployment using AWS, Linux, Git, GitHub, Docker and Kubernetes. I provision infrastructure with Terraform and automate CI/CD pipelines with Jenkins. I have deployed applications on K3s and Amazon EKS, with monitoring and security tools such as Prometheus, Grafana and Trivy.
+I am Ram Sahu, a DevOps engineer focused on application deployment using AWS, Linux, Git, GitHub, Docker and Kubernetes.
+I provision infrastructure with Terraform and automate CI/CD pipelines with Jenkins.
+I have deployed applications on K3s and Amazon EKS, with monitoring and security tools such as Prometheus, Grafana and Trivy.
 ---
 
 ## 🛠️ Tech Stack
@@ -16,6 +18,23 @@ I am Ram Sahu, a cloud and DevOps engineer focused on application deployment usi
 ## 🔄 My DevOps Workflow
 
 <img src="./pipeline.svg" width="100%" alt="Code, Build, Scan, Package, Deploy, Monitor"/>
+
+---
+
+## 💼 Experience
+
+### 👨‍🏫 DevOps Engineer Trainer — Cloudblitz (Powered by Greamio Technology)
+**Dec 2025 – Present** • Indore, M.P.
+- Deliver hands-on DevOps training on Linux, AWS, Docker, Jenkins and Terraform
+- Demonstrate AWS workflows (EC2, IAM, S3, VPC) and Docker image and container operations
+- Prepare labs and guide learners through Git, CI/CD and infrastructure provisioning
+- Explain deployment steps, verification, log checks and troubleshooting
+
+### 🖥️ IT Support — District e-Governance Society, Collectorate Anuppur (M.P.)
+**Jun 2023 – Nov 2025**
+- Supported government platforms including UIDAI, SAMAGRA, CM Helpline and MP e-Office
+- Logged, tracked and escalated technical issues through IT tickets
+- Handled desktop systems, basic networking, hardware and troubleshooting
 
 ---
 
