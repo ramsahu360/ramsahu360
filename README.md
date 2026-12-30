@@ -30,7 +30,7 @@ I have deployed applications on K3s and Amazon EKS, with monitoring and security
 - Prepare labs and guide learners through Git, CI/CD and infrastructure provisioning
 - Explain deployment steps, verification, log checks and troubleshooting
 
-### 🖥️ IT Support — District e-Governance Society, Collectorate Anuppur (M.P.)
+### 🖥️ IT Support — District e-Governance Department, Collectorate Anuppur (M.P.)
 **Jun 2023 – Nov 2025**
 - Supported government platforms including UIDAI, SAMAGRA, CM Helpline and MP e-Office
 - Logged, tracked and escalated technical issues through IT tickets
